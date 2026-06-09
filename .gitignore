@@ -1,0 +1,13 @@
+node_modules
+.next
+dist
+.env
+.env.local
+
+# Go
+backend/bin
+backend/tmp
+*.exe
+
+# OS
+.DS_Store
